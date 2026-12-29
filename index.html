@@ -68,7 +68,7 @@ section{padding:72px 22px;position:relative}
 .portrait{width:min(560px,100%);height:56vh;min-height:360px;margin-top:auto}
 .portrait>div{width:100%;height:100%;background:none;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;filter:grayscale(var(--g,1))}
 </style>
-<nav aria-label="Sections"><a class="logo" href="#home">F &amp; S</a><a href="#couple">Story</a><a href="#itinerary">Wedding</a><a href="#invitation">Location</a><a href="#family">Family</a><a href="#rsvp">RSVP</a><a href="#gallery">Gallery</a></nav>
+<nav aria-label="Sections"><a class="logo" href="#home">F &amp; S</a><a href="#story">Story</a><a href="#itinerary">Wedding</a><a href="#invitation">Location</a><a href="#family">Family</a><a href="#rsvp">RSVP</a><a href="#gallery">Gallery</a></nav>
 <header class="hero" id="home">
 <div class="shot" id="portrait"><img src="photos/hands.jpg" alt="Shone and Fiyona linking little fingers"></div>
 <div class="words"><p>Together with their families</p><h1 class="notranslate" translate="no">Fiyona <span>&amp;</span> Shone</h1>
@@ -128,12 +128,7 @@ section,header{scroll-margin-top:44px}
   <h2>Until our betrothal</h2>
   <div class="count"><div><b id="d">–</b><span class="label">Days</span></div><div><b id="h">–</b><span class="label">Hours</span></div><div><b id="m">–</b><span class="label">Mins</span></div><div><b id="s">–</b><span class="label">Secs</span></div></div>
 </div></section>
-<section class="x" id="couple"><h2>Two Hearts, One Journey</h2>
-
-<div class="stack">
-<article class="pc"><div class="oval"><img src="photos/groom.jpg" alt="Shone"></div><div class="role">GROOM</div><h3>Shone Saji John</h3><p class="kin">Beloved son of Saji &amp; Shyni</p><p class="about">With a heart full of dreams and a life filled with love, Shone looks forward to beginning a beautiful new chapter with his soulmate, Fiyona.</p></article>
-<article class="pc"><div class="oval"><img src="photos/bride.jpg" alt="Fiyona"></div><div class="role">BRIDE</div><h3>Fiyona Elsa Jose</h3><p class="kin">Loved daughter of Jose &amp; Ammini</p><p class="about">With a heart full of hope and gratitude, Fiyona looks forward to a lifetime of love, laughter and togetherness with Shone.</p></article>
-</div><div class="wrap story">
+<section id="story"><div class="wrap story">
   <p class="label">Our story</p>
   <h2>He Fell First, She Fell Harder</h2>
 <p>Some love stories begin with friendship, but ours began with two strangers and an unexpected connection.</p>
@@ -150,6 +145,12 @@ section,header{scroll-margin-top:44px}
 
 <p>And so, our forever begins.</p>
 
+</div></section>
+<section class="x" id="couple">
+
+<div class="stack">
+<article class="pc"><div class="oval"><img src="photos/groom.jpg" alt="Shone"></div><div class="role">GROOM</div><h3>Shone Saji John</h3><p class="kin">Beloved son of Saji &amp; Shyni</p><p class="about">With a heart full of dreams and a life filled with love, Shone looks forward to beginning a beautiful new chapter with his soulmate, Fiyona.</p></article>
+<article class="pc"><div class="oval"><img src="photos/bride.jpg" alt="Fiyona"></div><div class="role">BRIDE</div><h3>Fiyona Elsa Jose</h3><p class="kin">Loved daughter of Jose &amp; Ammini</p><p class="about">With a heart full of hope and gratitude, Fiyona looks forward to a lifetime of love, laughter and togetherness with Shone.</p></article>
 </div></section>
 <section class="x" id="itinerary"><h2>Wedding Itinerary</h2>
 <div class="ev"><div class="d"><span>SUNDAY</span><b>31</b><span>JAN 2027</span></div><div class="t"><h3>Betrothal</h3><p class="tm">5:00 PM</p><p>St. Mary's Soonoro Jacobite Syrian Church, Sulthan Bathery</p><p class="at">Elegant traditional attire</p></div></div>
@@ -602,16 +603,31 @@ even();addEventListener("load",even);addEventListener("resize",even);document.fo
 :is(html,#_#_#_) body #home .words h1{font-size:clamp(46px,10vh,92px)!important;margin:2vh 0!important;line-height:1!important}
 :is(html,#_#_#_) body #home .words .day{margin-top:3vh!important}
 }</style>
-<style id="merged">
-:is(html,#_#_#_) body #couple .story{margin:56px auto 0;padding:40px 6px 8px;border-top:1px solid #c9a96a}
-:is(html,#_#_#_) body #couple .story p:not(.label){color:#4b423a!important}
-:is(html,#_#_#_) body #couple .story .label{color:#8a6524!important}
-</style>
 <style id="navtop">
 :is(html,#_#_#_) body :is(section,header){scroll-margin-top:var(--nav,56px)!important}
 :is(html,#_#_#_) body #home{min-height:calc(100svh - var(--nav,56px))!important}
 @media (min-width:900px) and (orientation:landscape){:is(html,#_#_#_) body #home{height:calc(100svh - var(--nav,56px))!important;min-height:500px!important}}
 </style>
 <script>(()=>{const n=document.querySelector("nav"),f=()=>document.documentElement.style.setProperty("--nav",n.offsetHeight+"px");f();addEventListener("load",f);addEventListener("resize",f)})()</script>
+<style id="navclear">
+:is(html,#_#_#_) body nav{position:fixed!important;top:0;left:0;right:0;transition:background-color .3s}
+:is(html,#_#_#_) body nav.clear{background:linear-gradient(#0009,#0000)!important;border-bottom-color:transparent}
+:is(html,#_#_#_) body nav.clear a{color:#fffaf3!important;text-shadow:0 1px 4px #000c}
+:is(html,#_#_#_) body #home{min-height:100svh!important}
+@media (min-width:900px) and (orientation:landscape){:is(html,#_#_#_) body #home{height:100svh!important;min-height:560px!important}}
+</style>
+<script>(()=>{const n=document.querySelector("nav"),h=document.getElementById("home"),img=h.querySelector(".shot"),
+f=()=>n.classList.toggle("clear",img.getBoundingClientRect().bottom>n.offsetHeight&&h.getBoundingClientRect().bottom>n.offsetHeight*2);
+f();addEventListener("scroll",f,{passive:true});addEventListener("resize",f);addEventListener("load",f)})()</script>
+<style id="navclear2">
+:is(html,#_#_#_) body nav.clear{border-bottom:0!important}
+:is(html,#_#_#_) body nav.clear #lang{background:transparent!important;color:inherit}
+:is(html,#_#_#_) body nav.clear #lang{color:#fffaf3}
+:is(html,#_#_#_) body nav.clear #lang option{color:#2e0a14}
+@media (min-width:900px) and (orientation:landscape){
+:is(html,#_#_#_) body nav.clear{background:transparent!important}
+:is(html,#_#_#_) body nav.clear :is(a,#lang){color:#3b0816!important;text-shadow:0 0 6px #fff,0 0 12px #fff,0 0 3px #fff}
+}
+</style>
 </body>
 </html>
